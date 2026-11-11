@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **ReFeree-Radar-SLAM is now part of [ReFeree](https://github.com/sparolab/ReFeree)** (v2.0.0): the same radar odometry and ReFeree loop closing, on ROS 1 **and** ROS 2, with multi-session SLAM, Docker images and `pip install referee-radar`. This repository is archived; please use [ReFeree](https://github.com/sparolab/ReFeree).
+
 <div align="center">
   <h1>ReFeree-Radar-SLAM</h1>
   <a href=""><img src="https://img.shields.io/badge/-C++-blue?logo=cplusplus" /></a>
